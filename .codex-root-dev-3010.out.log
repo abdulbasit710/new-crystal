@@ -1,0 +1,21 @@
+
+> sbf-world-os@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3010
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 2.9s
+ ✓ Compiled /api/portal/brad/health in 281ms (85 modules)
+ GET /api/portal/brad/health?email=brad%40keatyrealestate.com 200 in 6223ms
+ GET /api/portal/brad/health?email=brad%40keatyrealestate.com 200 in 2754ms
+ GET /api/portal/brad/health?email=brad%40keatyrealestate.com 200 in 1640ms
+ ✓ Compiled /api/portal/brad/summary in 180ms (87 modules)
+ GET /api/portal/brad/summary?email=brad%40keatyrealestate.com 200 in 5000ms
+ ✓ Compiled /api/notion/portal/current in 212ms (91 modules)
+ POST /api/notion/portal/current 200 in 7531ms
+ ✓ Compiled in 42ms
+ ✓ Compiled in 961ms (203 modules)
+ ✓ Compiled in 585ms (203 modules)

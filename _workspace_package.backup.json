@@ -1,0 +1,11 @@
+{
+  "name": "sbf-world-brad-portal-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix sbf_admin_partner_approval_notifications_work run dev",
+    "build": "npm --prefix sbf_admin_partner_approval_notifications_work run build",
+    "start": "npm --prefix sbf_admin_partner_approval_notifications_work run start",
+    "install:app": "npm --prefix sbf_admin_partner_approval_notifications_work install"
+  }
+}
